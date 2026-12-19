@@ -1,0 +1,17 @@
+{
+  "source_lang": "en",
+  "provider": "gemini",
+  "api_key": "",
+  "api_base_url": "https://api.openai.com/v1",
+  "model_name": "gemini-2.5-flash",
+  "style_preset": "natural",
+  "scan_interval_ms": 450,
+  "diff_threshold": 4.0,
+  "overlay_opacity": 245,
+  "local_ollama_url": "http://localhost:11434/v1",
+  "local_ollama_model": "qwen2.5:3b",
+  "use_local_mode": false,
+  "text_color_mode": "original",
+  "region_bg_style": "frosted_dark",
+  "app_mode": "movie"
+}

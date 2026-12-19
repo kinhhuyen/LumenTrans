@@ -1,0 +1,32 @@
+# Secrets & user local runtime data (NEVER commit)
+config.json
+.env
+.env.*
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.mypy_cache/
+
+# Logs & temporary debug images
+*.log
+debug_*.png
+debug_*.jpg
+*.tmp
+
+# PyInstaller build artifacts & portable releases
+build/
+dist/
+release/
+*.zip
+*.spec
